@@ -1,0 +1,11 @@
+# Dependencies
+node_modules/
+
+# Environment Variables File (DO NOT COMMIT THIS)
+.env
+
+# User-uploaded content (if you have an uploads folder)
+public/uploads/
+
+# Log files
+*.log
